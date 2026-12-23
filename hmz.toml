@@ -1,0 +1,21 @@
+format = "0"
+type = "flow"
+id = "humanize-rlcr"
+name = "RLCR"
+description = "PolyArch/humanize's gen-idea, gen-plan and RLCR loops: plan first, then build under review."
+url = "git+https://github.com/humanfia/humanize-rlcr"
+
+[entries.gen-idea]
+function = "__init__:gen_idea"
+name = "gen-idea"
+description = "Opens a loose idea into a repo-grounded draft."
+
+[entries.gen-plan]
+function = "__init__:gen_plan"
+name = "gen-plan"
+description = "Turns a draft into a plan the writing and the reading side have converged on."
+
+[entries.rlcr]
+function = "__init__:rlcr"
+name = "RLCR"
+description = "Builds the plan under review until nothing is left to say."
